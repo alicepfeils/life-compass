@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+env/
+.venv/
+venv/
+
+# Environment Variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Virtualenv Scripts
+activate.bat
+activate.ps1
+
+# TypeScript/Build caches
+*.tsbuildinfo
+dist/

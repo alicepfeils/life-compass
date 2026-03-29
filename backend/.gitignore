@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+
+# Firebase credentials (never commit)
+credentials/
+*.json
+
+# Test artefacts
+.pytest_cache/
+htmlcov/
+.coverage
